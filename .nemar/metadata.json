@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Fan Wang": {
+      "orcid": "0009-0008-8794-5360"
+    },
+    "Yanxiao Chen": {},
+    "Peng Wang": {
+      "orcid": "0009-0008-8794-5360"
+    },
+    "Anmin Gong": {},
+    "Hui Xu": {},
+    "Yunfa Fu": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-026-06708-3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.29987758.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000466",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000466",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "62376112"
+    }
+  ],
+  "title": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "25.31 GB (108 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yaml",
+    ".zip"
+  ],
+  "description": "This dataset contains 32-channel EEG recorded from 21 healthy adults performing handwriting imagery of Chinese character strokes (5 classes) and Pinyin single vowels (6 classes). Each task was recorded in two sessions on separate days, yielding about 18,480 trials. It is intended for developing and benchmarking brain-computer interface decoding of imagined handwriting, and EEGNet decoding with within-session cross-validation is included.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSenW32 32-channel Ag/AgCl cap at 1000 Hz, with a 0.1-100 Hz hardware band-pass, CPz reference and Fpz ground. In each 4 s trial, participants imagined the kinesthetic act of writing a visually cued stroke or vowel. No software filtering was applied to the released data.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "handwriting imagery"
+    },
+    {
+      "term": "Chinese character strokes"
+    },
+    {
+      "term": "Pinyin vowels"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+    }
+  ],
+  "source_hash": "06d79a45a7685b9b846a02f0d9c1f5240a6c962ab117324b6d87e0df37b13053"
+}
