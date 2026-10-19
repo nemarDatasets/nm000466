@@ -1,0 +1,5 @@
+1.0.0  2025-06-18
+- Initial release of Handwriting Motor Imagery EEG Dataset
+- Includes raw EEG data from 20 recruited participants
+  * Analyzed data: 16 participants (4 excluded due to poor signal quality)
+  * Excluded participant IDs: sub-02, sub-04, sub-09, sub-16

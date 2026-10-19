@@ -1,0 +1,400 @@
+onset	duration	trial_type	value	sample	response_time
+71.399	3.999	turning	5	71399	n/a
+83.221	0.0	EDGE boundary	1	83221	n/a
+83.221	3.999	vertical	6	83221	n/a
+95.044	0.0	EDGE boundary	1	95044	n/a
+95.044	3.999	horizontal	2	95044	n/a
+106.866	0.0	EDGE boundary	1	106866	n/a
+106.866	3.999	left_falling	3	106866	n/a
+118.688	0.0	EDGE boundary	1	118688	n/a
+118.688	3.999	right_falling	4	118688	n/a
+130.51	0.0	EDGE boundary	1	130510	n/a
+130.51	3.999	horizontal	2	130510	n/a
+142.333	0.0	EDGE boundary	1	142333	n/a
+142.333	3.999	left_falling	3	142333	n/a
+154.155	0.0	EDGE boundary	1	154155	n/a
+154.155	3.999	vertical	6	154155	n/a
+165.977	0.0	EDGE boundary	1	165977	n/a
+165.977	3.999	turning	5	165977	n/a
+177.799	0.0	EDGE boundary	1	177799	n/a
+177.799	3.999	right_falling	4	177799	n/a
+189.622	0.0	EDGE boundary	1	189622	n/a
+189.622	3.999	left_falling	3	189622	n/a
+201.443	0.0	EDGE boundary	1	201443	n/a
+201.443	3.999	vertical	6	201443	n/a
+213.266	0.0	EDGE boundary	1	213266	n/a
+213.266	3.999	turning	5	213266	n/a
+225.088	0.0	EDGE boundary	1	225088	n/a
+225.088	3.999	horizontal	2	225088	n/a
+236.911	0.0	EDGE boundary	1	236911	n/a
+236.911	3.999	right_falling	4	236911	n/a
+248.732	0.0	EDGE boundary	1	248732	n/a
+248.732	3.999	turning	5	248732	n/a
+260.554	0.0	EDGE boundary	1	260554	n/a
+260.554	3.999	horizontal	2	260554	n/a
+272.377	0.0	EDGE boundary	1	272377	n/a
+272.377	3.999	vertical	6	272377	n/a
+284.2	0.0	EDGE boundary	1	284200	n/a
+284.2	3.999	right_falling	4	284200	n/a
+296.022	0.0	EDGE boundary	1	296022	n/a
+296.022	3.999	left_falling	3	296022	n/a
+307.844	0.0	EDGE boundary	1	307844	n/a
+307.844	3.999	vertical	6	307844	n/a
+319.666	0.0	EDGE boundary	1	319666	n/a
+319.666	3.999	right_falling	4	319666	n/a
+331.489	0.0	EDGE boundary	1	331489	n/a
+331.489	3.999	horizontal	2	331489	n/a
+343.311	0.0	EDGE boundary	1	343311	n/a
+343.311	3.999	left_falling	3	343311	n/a
+355.133	0.0	EDGE boundary	1	355133	n/a
+355.133	3.999	turning	5	355133	n/a
+366.956	0.0	EDGE boundary	1	366956	n/a
+366.956	3.999	right_falling	4	366956	n/a
+378.778	0.0	EDGE boundary	1	378778	n/a
+378.778	3.999	turning	5	378778	n/a
+390.599	0.0	EDGE boundary	1	390599	n/a
+390.599	3.999	left_falling	3	390599	n/a
+402.422	0.0	EDGE boundary	1	402422	n/a
+402.422	3.999	horizontal	2	402422	n/a
+414.244	0.0	EDGE boundary	1	414244	n/a
+414.244	3.999	vertical	6	414244	n/a
+426.067	0.0	EDGE boundary	1	426067	n/a
+426.067	3.999	right_falling	4	426067	n/a
+437.889	0.0	EDGE boundary	1	437889	n/a
+437.889	3.999	horizontal	2	437889	n/a
+449.711	0.0	EDGE boundary	1	449711	n/a
+449.711	3.999	turning	5	449711	n/a
+461.533	0.0	EDGE boundary	1	461533	n/a
+461.533	3.999	vertical	6	461533	n/a
+473.355	0.0	EDGE boundary	1	473355	n/a
+473.355	3.999	left_falling	3	473355	n/a
+485.178	0.0	EDGE boundary	1	485178	n/a
+485.178	3.999	horizontal	2	485178	n/a
+497.0	0.0	EDGE boundary	1	497000	n/a
+497.0	3.999	left_falling	3	497000	n/a
+508.823	0.0	EDGE boundary	1	508823	n/a
+508.823	3.999	vertical	6	508823	n/a
+520.644	0.0	EDGE boundary	1	520644	n/a
+520.644	3.999	turning	5	520644	n/a
+532.467	0.0	EDGE boundary	1	532467	n/a
+532.467	3.999	right_falling	4	532467	n/a
+544.289	0.0	EDGE boundary	1	544289	n/a
+544.289	3.999	turning	5	544289	n/a
+556.112	0.0	EDGE boundary	1	556112	n/a
+556.112	3.999	vertical	6	556112	n/a
+567.934	0.0	EDGE boundary	1	567934	n/a
+567.934	3.999	right_falling	4	567934	n/a
+579.756	0.0	EDGE boundary	1	579756	n/a
+579.756	3.999	left_falling	3	579756	n/a
+591.578	0.0	EDGE boundary	1	591578	n/a
+591.578	3.999	horizontal	2	591578	n/a
+603.4	0.0	EDGE boundary	1	603400	n/a
+603.4	3.999	turning	5	603400	n/a
+615.223	0.0	EDGE boundary	1	615223	n/a
+615.223	3.999	vertical	6	615223	n/a
+627.044	0.0	EDGE boundary	1	627044	n/a
+627.044	3.999	right_falling	4	627044	n/a
+638.867	0.0	EDGE boundary	1	638867	n/a
+638.867	3.999	left_falling	3	638867	n/a
+650.689	0.0	EDGE boundary	1	650689	n/a
+650.689	3.999	horizontal	2	650689	n/a
+779.323	0.0	EDGE boundary	1	779323	n/a
+779.323	3.999	right_falling	4	779323	n/a
+791.145	0.0	EDGE boundary	1	791145	n/a
+791.145	3.999	vertical	6	791145	n/a
+802.967	0.0	EDGE boundary	1	802967	n/a
+802.967	3.999	left_falling	3	802967	n/a
+814.789	0.0	EDGE boundary	1	814789	n/a
+814.789	3.999	turning	5	814789	n/a
+826.613	0.0	EDGE boundary	1	826613	n/a
+826.613	3.999	horizontal	2	826613	n/a
+838.435	0.0	EDGE boundary	1	838435	n/a
+838.435	3.999	right_falling	4	838435	n/a
+850.257	0.0	EDGE boundary	1	850257	n/a
+850.257	3.999	left_falling	3	850257	n/a
+862.079	0.0	EDGE boundary	1	862079	n/a
+862.079	3.999	horizontal	2	862079	n/a
+873.901	0.0	EDGE boundary	1	873901	n/a
+873.901	3.999	turning	5	873901	n/a
+885.723	0.0	EDGE boundary	1	885723	n/a
+885.723	3.999	vertical	6	885723	n/a
+897.545	0.0	EDGE boundary	1	897545	n/a
+897.545	3.999	left_falling	3	897545	n/a
+909.368	0.0	EDGE boundary	1	909368	n/a
+909.368	3.999	horizontal	2	909368	n/a
+921.19	0.0	EDGE boundary	1	921190	n/a
+921.19	3.999	turning	5	921190	n/a
+933.012	0.0	EDGE boundary	1	933012	n/a
+933.012	3.999	vertical	6	933012	n/a
+944.835	0.0	EDGE boundary	1	944835	n/a
+944.835	3.999	right_falling	4	944835	n/a
+956.657	0.0	EDGE boundary	1	956657	n/a
+956.657	3.999	turning	5	956657	n/a
+968.479	0.0	EDGE boundary	1	968479	n/a
+968.479	3.999	right_falling	4	968479	n/a
+980.302	0.0	EDGE boundary	1	980302	n/a
+980.302	3.999	vertical	6	980302	n/a
+992.124	0.0	EDGE boundary	1	992124	n/a
+992.124	3.999	horizontal	2	992124	n/a
+1003.946	0.0	EDGE boundary	1	1003946	n/a
+1003.946	3.999	left_falling	3	1003946	n/a
+1015.768	0.0	EDGE boundary	1	1015768	n/a
+1015.768	3.999	horizontal	2	1015768	n/a
+1027.59	0.0	EDGE boundary	1	1027590	n/a
+1027.59	3.999	turning	5	1027590	n/a
+1039.413	0.0	EDGE boundary	1	1039413	n/a
+1039.413	3.999	left_falling	3	1039413	n/a
+1051.235	0.0	EDGE boundary	1	1051235	n/a
+1051.235	3.999	right_falling	4	1051235	n/a
+1063.057	0.0	EDGE boundary	1	1063057	n/a
+1063.057	3.999	vertical	6	1063057	n/a
+1074.879	0.0	EDGE boundary	1	1074879	n/a
+1074.879	3.999	left_falling	3	1074879	n/a
+1086.701	0.0	EDGE boundary	1	1086701	n/a
+1086.701	3.999	horizontal	2	1086701	n/a
+1098.524	0.0	EDGE boundary	1	1098524	n/a
+1098.524	3.999	vertical	6	1098524	n/a
+1110.346	0.0	EDGE boundary	1	1110346	n/a
+1110.346	3.999	turning	5	1110346	n/a
+1122.168	0.0	EDGE boundary	1	1122168	n/a
+1122.168	3.999	right_falling	4	1122168	n/a
+1133.991	0.0	EDGE boundary	1	1133991	n/a
+1133.991	3.999	left_falling	3	1133991	n/a
+1145.813	0.0	EDGE boundary	1	1145813	n/a
+1145.813	3.999	right_falling	4	1145813	n/a
+1157.635	0.0	EDGE boundary	1	1157635	n/a
+1157.635	3.999	horizontal	2	1157635	n/a
+1169.458	0.0	EDGE boundary	1	1169458	n/a
+1169.458	3.999	turning	5	1169458	n/a
+1181.28	0.0	EDGE boundary	1	1181280	n/a
+1181.28	3.999	vertical	6	1181280	n/a
+1193.102	0.0	EDGE boundary	1	1193102	n/a
+1193.102	3.999	horizontal	2	1193102	n/a
+1204.924	0.0	EDGE boundary	1	1204924	n/a
+1204.924	3.999	turning	5	1204924	n/a
+1216.746	0.0	EDGE boundary	1	1216746	n/a
+1216.746	3.999	vertical	6	1216746	n/a
+1228.569	0.0	EDGE boundary	1	1228569	n/a
+1228.569	3.999	right_falling	4	1228569	n/a
+1240.391	0.0	EDGE boundary	1	1240391	n/a
+1240.391	3.999	left_falling	3	1240391	n/a
+1252.213	0.0	EDGE boundary	1	1252213	n/a
+1252.213	3.999	turning	5	1252213	n/a
+1264.036	0.0	EDGE boundary	1	1264036	n/a
+1264.036	3.999	right_falling	4	1264036	n/a
+1275.858	0.0	EDGE boundary	1	1275858	n/a
+1275.858	3.999	vertical	6	1275858	n/a
+1287.679	0.0	EDGE boundary	1	1287679	n/a
+1287.679	3.999	horizontal	2	1287679	n/a
+1299.502	0.0	EDGE boundary	1	1299502	n/a
+1299.502	3.999	left_falling	3	1299502	n/a
+1311.325	0.0	EDGE boundary	1	1311325	n/a
+1311.325	3.999	horizontal	2	1311325	n/a
+1323.147	0.0	EDGE boundary	1	1323147	n/a
+1323.147	3.999	turning	5	1323147	n/a
+1334.969	0.0	EDGE boundary	1	1334969	n/a
+1334.969	3.999	left_falling	3	1334969	n/a
+1346.791	0.0	EDGE boundary	1	1346791	n/a
+1346.791	3.999	right_falling	4	1346791	n/a
+1358.613	0.0	EDGE boundary	1	1358613	n/a
+1358.613	3.999	vertical	6	1358613	n/a
+1509.098	0.0	EDGE boundary	1	1509098	n/a
+1509.098	3.999	turning	5	1509098	n/a
+1520.925	0.0	EDGE boundary	1	1520925	n/a
+1520.925	3.999	right_falling	4	1520925	n/a
+1532.747	0.0	EDGE boundary	1	1532747	n/a
+1532.747	3.999	horizontal	2	1532747	n/a
+1544.569	0.0	EDGE boundary	1	1544569	n/a
+1544.569	3.999	vertical	6	1544569	n/a
+1556.391	0.0	EDGE boundary	1	1556391	n/a
+1556.391	3.999	left_falling	3	1556391	n/a
+1568.215	0.0	EDGE boundary	1	1568215	n/a
+1568.215	3.999	right_falling	4	1568215	n/a
+1580.037	0.0	EDGE boundary	1	1580037	n/a
+1580.037	3.999	horizontal	2	1580037	n/a
+1591.858	0.0	EDGE boundary	1	1591858	n/a
+1591.858	3.999	left_falling	3	1591858	n/a
+1603.681	0.0	EDGE boundary	1	1603681	n/a
+1603.681	3.999	turning	5	1603681	n/a
+1615.503	0.0	EDGE boundary	1	1615503	n/a
+1615.503	3.999	vertical	6	1615503	n/a
+1627.326	0.0	EDGE boundary	1	1627326	n/a
+1627.326	3.999	turning	5	1627326	n/a
+1639.147	0.0	EDGE boundary	1	1639147	n/a
+1639.147	3.999	right_falling	4	1639147	n/a
+1650.969	0.0	EDGE boundary	1	1650969	n/a
+1650.969	3.999	left_falling	3	1650969	n/a
+1662.792	0.0	EDGE boundary	1	1662792	n/a
+1662.792	3.999	vertical	6	1662792	n/a
+1674.615	0.0	EDGE boundary	1	1674615	n/a
+1674.615	3.999	horizontal	2	1674615	n/a
+1686.436	0.0	EDGE boundary	1	1686436	n/a
+1686.436	3.999	vertical	6	1686436	n/a
+1698.258	0.0	EDGE boundary	1	1698258	n/a
+1698.258	3.999	horizontal	2	1698258	n/a
+1710.081	0.0	EDGE boundary	1	1710081	n/a
+1710.081	3.999	turning	5	1710081	n/a
+1721.903	0.0	EDGE boundary	1	1721903	n/a
+1721.903	3.999	right_falling	4	1721903	n/a
+1733.725	0.0	EDGE boundary	1	1733725	n/a
+1733.725	3.999	left_falling	3	1733725	n/a
+1745.548	0.0	EDGE boundary	1	1745548	n/a
+1745.548	3.999	vertical	6	1745548	n/a
+1757.37	0.0	EDGE boundary	1	1757370	n/a
+1757.37	3.999	right_falling	4	1757370	n/a
+1769.192	0.0	EDGE boundary	1	1769192	n/a
+1769.192	3.999	horizontal	2	1769192	n/a
+1781.014	0.0	EDGE boundary	1	1781014	n/a
+1781.014	3.999	turning	5	1781014	n/a
+1792.837	0.0	EDGE boundary	1	1792837	n/a
+1792.837	3.999	left_falling	3	1792837	n/a
+1804.659	0.0	EDGE boundary	1	1804659	n/a
+1804.659	3.999	right_falling	4	1804659	n/a
+1816.482	0.0	EDGE boundary	1	1816482	n/a
+1816.482	3.999	vertical	6	1816482	n/a
+1828.303	0.0	EDGE boundary	1	1828303	n/a
+1828.303	3.999	turning	5	1828303	n/a
+1840.126	0.0	EDGE boundary	1	1840126	n/a
+1840.126	3.999	horizontal	2	1840126	n/a
+1851.949	0.0	EDGE boundary	1	1851949	n/a
+1851.949	3.999	left_falling	3	1851949	n/a
+1863.77	0.0	EDGE boundary	1	1863770	n/a
+1863.77	3.999	turning	5	1863770	n/a
+1875.593	0.0	EDGE boundary	1	1875593	n/a
+1875.593	3.999	right_falling	4	1875593	n/a
+1887.415	0.0	EDGE boundary	1	1887415	n/a
+1887.415	3.999	left_falling	3	1887415	n/a
+1899.237	0.0	EDGE boundary	1	1899237	n/a
+1899.237	3.999	horizontal	2	1899237	n/a
+1911.06	0.0	EDGE boundary	1	1911060	n/a
+1911.06	3.999	vertical	6	1911060	n/a
+1922.882	0.0	EDGE boundary	1	1922882	n/a
+1922.882	3.999	turning	5	1922882	n/a
+1934.704	0.0	EDGE boundary	1	1934704	n/a
+1934.704	3.999	right_falling	4	1934704	n/a
+1946.526	0.0	EDGE boundary	1	1946526	n/a
+1946.526	3.999	vertical	6	1946526	n/a
+1958.348	0.0	EDGE boundary	1	1958348	n/a
+1958.348	3.999	horizontal	2	1958348	n/a
+1970.171	0.0	EDGE boundary	1	1970171	n/a
+1970.171	3.999	left_falling	3	1970171	n/a
+1981.993	0.0	EDGE boundary	1	1981993	n/a
+1981.993	3.999	vertical	6	1981993	n/a
+1993.815	0.0	EDGE boundary	1	1993815	n/a
+1993.815	3.999	left_falling	3	1993815	n/a
+2005.637	0.0	EDGE boundary	1	2005637	n/a
+2005.637	3.999	horizontal	2	2005637	n/a
+2017.46	0.0	EDGE boundary	1	2017460	n/a
+2017.46	3.999	turning	5	2017460	n/a
+2029.282	0.0	EDGE boundary	1	2029282	n/a
+2029.282	3.999	right_falling	4	2029282	n/a
+2041.104	0.0	EDGE boundary	1	2041104	n/a
+2041.104	3.999	vertical	6	2041104	n/a
+2052.926	0.0	EDGE boundary	1	2052926	n/a
+2052.926	3.999	right_falling	4	2052926	n/a
+2064.749	0.0	EDGE boundary	1	2064749	n/a
+2064.749	3.999	horizontal	2	2064749	n/a
+2076.571	0.0	EDGE boundary	1	2076571	n/a
+2076.571	3.999	turning	5	2076571	n/a
+2088.393	0.0	EDGE boundary	1	2088393	n/a
+2088.393	3.999	left_falling	3	2088393	n/a
+2291.033	0.0	EDGE boundary	1	2291033	n/a
+2291.033	3.999	vertical	6	2291033	n/a
+2302.866	0.0	EDGE boundary	1	2302866	n/a
+2302.866	3.999	right_falling	4	2302866	n/a
+2314.688	0.0	EDGE boundary	1	2314688	n/a
+2314.688	3.999	horizontal	2	2314688	n/a
+2326.511	0.0	EDGE boundary	1	2326511	n/a
+2326.511	3.999	left_falling	3	2326511	n/a
+2338.332	0.0	EDGE boundary	1	2338332	n/a
+2338.332	3.999	turning	5	2338332	n/a
+2350.154	0.0	EDGE boundary	1	2350154	n/a
+2350.154	3.999	left_falling	3	2350154	n/a
+2361.978	0.0	EDGE boundary	1	2361978	n/a
+2361.978	3.999	vertical	6	2361978	n/a
+2373.799	0.0	EDGE boundary	1	2373799	n/a
+2373.799	3.999	turning	5	2373799	n/a
+2385.621	0.0	EDGE boundary	1	2385621	n/a
+2385.621	3.999	horizontal	2	2385621	n/a
+2397.444	0.0	EDGE boundary	1	2397444	n/a
+2397.444	3.999	right_falling	4	2397444	n/a
+2409.267	0.0	EDGE boundary	1	2409267	n/a
+2409.267	3.999	vertical	6	2409267	n/a
+2421.089	0.0	EDGE boundary	1	2421089	n/a
+2421.089	3.999	horizontal	2	2421089	n/a
+2432.91	0.0	EDGE boundary	1	2432910	n/a
+2432.91	3.999	turning	5	2432910	n/a
+2444.734	0.0	EDGE boundary	1	2444734	n/a
+2444.734	3.999	right_falling	4	2444734	n/a
+2456.555	0.0	EDGE boundary	1	2456555	n/a
+2456.555	3.999	left_falling	3	2456555	n/a
+2468.377	0.0	EDGE boundary	1	2468377	n/a
+2468.377	3.999	vertical	6	2468377	n/a
+2480.199	0.0	EDGE boundary	1	2480199	n/a
+2480.199	3.999	right_falling	4	2480199	n/a
+2492.023	0.0	EDGE boundary	1	2492023	n/a
+2492.023	3.999	left_falling	3	2492023	n/a
+2503.844	0.0	EDGE boundary	1	2503844	n/a
+2503.844	3.999	turning	5	2503844	n/a
+2515.667	0.0	EDGE boundary	1	2515667	n/a
+2515.667	3.999	horizontal	2	2515667	n/a
+2527.489	0.0	EDGE boundary	1	2527489	n/a
+2527.489	3.999	right_falling	4	2527489	n/a
+2539.311	0.0	EDGE boundary	1	2539311	n/a
+2539.311	3.999	vertical	6	2539311	n/a
+2551.133	0.0	EDGE boundary	1	2551133	n/a
+2551.133	3.999	left_falling	3	2551133	n/a
+2562.956	0.0	EDGE boundary	1	2562956	n/a
+2562.956	3.999	turning	5	2562956	n/a
+2574.778	0.0	EDGE boundary	1	2574778	n/a
+2574.778	3.999	horizontal	2	2574778	n/a
+2586.6	0.0	EDGE boundary	1	2586600	n/a
+2586.6	3.999	vertical	6	2586600	n/a
+2598.422	0.0	EDGE boundary	1	2598422	n/a
+2598.422	3.999	left_falling	3	2598422	n/a
+2610.244	0.0	EDGE boundary	1	2610244	n/a
+2610.244	3.999	horizontal	2	2610244	n/a
+2622.067	0.0	EDGE boundary	1	2622067	n/a
+2622.067	3.999	right_falling	4	2622067	n/a
+2633.889	0.0	EDGE boundary	1	2633889	n/a
+2633.889	3.999	turning	5	2633889	n/a
+2645.711	0.0	EDGE boundary	1	2645711	n/a
+2645.711	3.999	horizontal	2	2645711	n/a
+2657.533	0.0	EDGE boundary	1	2657533	n/a
+2657.533	3.999	turning	5	2657533	n/a
+2669.356	0.0	EDGE boundary	1	2669356	n/a
+2669.356	3.999	right_falling	4	2669356	n/a
+2681.178	0.0	EDGE boundary	1	2681178	n/a
+2681.178	3.999	left_falling	3	2681178	n/a
+2693.0	0.0	EDGE boundary	1	2693000	n/a
+2693.0	3.999	vertical	6	2693000	n/a
+2704.823	0.0	EDGE boundary	1	2704823	n/a
+2704.823	3.999	turning	5	2704823	n/a
+2716.645	0.0	EDGE boundary	1	2716645	n/a
+2716.645	3.999	left_falling	3	2716645	n/a
+2728.466	0.0	EDGE boundary	1	2728466	n/a
+2728.466	3.999	vertical	6	2728466	n/a
+2740.289	0.0	EDGE boundary	1	2740289	n/a
+2740.289	3.999	right_falling	4	2740289	n/a
+2752.111	0.0	EDGE boundary	1	2752111	n/a
+2752.111	3.999	horizontal	2	2752111	n/a
+2763.934	0.0	EDGE boundary	1	2763934	n/a
+2763.934	3.999	vertical	6	2763934	n/a
+2775.756	0.0	EDGE boundary	1	2775756	n/a
+2775.756	3.999	horizontal	2	2775756	n/a
+2787.578	0.0	EDGE boundary	1	2787578	n/a
+2787.578	3.999	right_falling	4	2787578	n/a
+2799.401	0.0	EDGE boundary	1	2799401	n/a
+2799.401	3.999	turning	5	2799401	n/a
+2811.223	0.0	EDGE boundary	1	2811223	n/a
+2811.223	3.999	left_falling	3	2811223	n/a
+2823.045	0.0	EDGE boundary	1	2823045	n/a
+2823.045	3.999	turning	5	2823045	n/a
+2834.866	0.0	EDGE boundary	1	2834866	n/a
+2834.866	3.999	horizontal	2	2834866	n/a
+2846.69	0.0	EDGE boundary	1	2846690	n/a
+2846.69	3.999	vertical	6	2846690	n/a
+2858.511	0.0	EDGE boundary	1	2858511	n/a
+2858.511	3.999	left_falling	3	2858511	n/a
+2870.333	0.0	EDGE boundary	1	2870333	n/a
+2870.333	3.999	right_falling	4	2870333	n/a

@@ -1,0 +1,177 @@
+Wang2026Handwriting
+===================
+
+Chinese handwriting imagery dataset (CCS-HI / SV-HI) from Wang et al. 2026 (cognitive paradigm).
+
+Dataset Overview
+----------------
+  Code: Wang2026Handwriting
+  Paradigm: cognitive
+  DOI: 10.1038/s41597-026-06708-3
+  Subjects: 21
+  Sessions per subject: 2
+  Events: horizontal=1, vertical=2, left_falling=3, right_falling=4, turning=5, a=11, o=12, e=13, i=14, u=15, v=16
+  Trial interval: [0.0, 3.999] s
+  Runs per session: 2
+  File format: BDF
+
+Acquisition
+-----------
+  Sampling rate: 1000.0 Hz
+  Number of channels: 32
+  Channel types: eeg=32
+  Channel names: Fp1, Fp2, Fz, F3, F4, F7, F8, FC1, FC2, FC3, FC4, FC5, FC6, Cz, C3, C4, T7, T8, CP1, CP2, CP5, CP6, Pz, P3, P4, P7, P8, PO3, PO4, Oz, O1, O2
+  Montage: standard_1005
+  Hardware: Neuracle NeuSenW32 32-channel Ag/AgCl cap
+  Reference: CPz
+  Ground: Fpz
+  Sensor type: Ag/AgCl
+  Line frequency: 50.0 Hz
+
+Participants
+------------
+  Number of subjects: 21
+  Health status: healthy
+  Age: mean=25.761904761904763, min=22, max=32
+  Gender distribution: male=13, female=8
+  Handedness: {'right': 21}
+  BCI experience: mixed (expert and novice groups)
+
+Experimental Protocol
+---------------------
+  Paradigm: cognitive
+  Task type: handwriting_imagery
+  Number of classes: 11
+  Class labels: horizontal, vertical, left_falling, right_falling, turning, a, o, e, i, u, v
+  Trial duration: 4.0 s
+  Study design: Two handwriting-imagery tasks: Chinese character strokes (CCS-HI, 5 classes) and Pinyin single vowels (SV-HI, 6 classes); each task recorded in two sessions on separate days
+  Study domain: communication
+  Feedback type: none
+  Stimulus type: visual cue (stroke or vowel to imagine writing)
+  Stimulus modalities: visual
+  Primary modality: visual
+  Synchronicity: synchronous
+  Mode: offline
+  Training/test split: False
+  Instructions: Subjects imagined the kinesthetic act of writing the cued Chinese character stroke or Pinyin vowel for the duration of the 4 s trial.
+
+HED Event Annotations
+---------------------
+  Schema: HED 8.4.0 | Browse: https://www.hedtags.org/hed-schema-browser
+
+  horizontal
+    ├─ Sensory-event
+    └─ Label/horizontal
+
+  vertical
+    ├─ Sensory-event
+    └─ Label/vertical
+
+  left_falling
+    ├─ Sensory-event
+    └─ Label/left_falling
+
+  right_falling
+    ├─ Sensory-event
+    └─ Label/right_falling
+
+  turning
+    ├─ Sensory-event
+    └─ Label/turning
+
+  a
+    ├─ Sensory-event
+    └─ Label/a
+
+  o
+    ├─ Sensory-event
+    └─ Label/o
+
+  e
+    ├─ Sensory-event
+    └─ Label/e
+
+  i
+    ├─ Sensory-event
+    └─ Label/i
+
+  u
+    ├─ Sensory-event
+    └─ Label/u
+
+  v
+    ├─ Sensory-event
+    └─ Label/v
+
+Paradigm-Specific Parameters
+----------------------------
+  Detected paradigm: cognitive
+  Imagery tasks: horizontal, vertical, left_falling, right_falling, turning
+  Imagery duration: 4.0 s
+
+Data Structure
+--------------
+  Trials: 18480
+  Trials context: 21 subjects x 2 sessions x (200 CCS-HI + 240 SV-HI trials) = 18,480 trials at the protocol's standard counts; two sessions carry fewer valid trials as released (sub-06 session 2 SV-HI: 225, sub-13 session 2 CCS-HI: 162)
+
+Preprocessing
+-------------
+  Data state: raw
+  Preprocessing applied: False
+  Highpass filter: 0.1 Hz
+  Lowpass filter: 100.0 Hz
+  Filter type: hardware
+  Epoch window: [0.0, 4.0]
+  Notes: Recorded with a 0.1-100 Hz hardware band-pass; the release applies no software filter.
+
+Signal Processing
+-----------------
+  Classifiers: EEGNet
+  Frequency bands: mu_beta=[8.0, 30.0] Hz
+
+Cross-Validation
+----------------
+  Method: 10-fold
+  Folds: 10
+  Evaluation type: within_session
+
+BCI Application
+---------------
+  Applications: communication
+  Environment: laboratory
+  Online feedback: False
+
+Tags
+----
+  Pathology: healthy
+  Modality: cognitive
+  Type: cognitive
+
+Documentation
+-------------
+  DOI: 10.1038/s41597-026-06708-3
+  License: CC-BY-4.0
+  Investigators: Fan Wang, Yanxiao Chen, Peng Wang, Anmin Gong, Hui Xu, Yunfa Fu
+  Senior author: Yunfa Fu
+  Institution: Minjiang University
+  Country: CN
+  Repository: figshare
+  Data URL: https://doi.org/10.6084/m9.figshare.29987758.v4
+  Publication year: 2026
+  Funding: National Natural Science Foundation of China (Grant No. 62376112)
+  Keywords: handwriting imagery, EEG, BCI, Chinese character strokes, Pinyin vowels
+
+References
+----------
+F. Wang, Y. Chen, P. Wang, A. Gong, H. Xu, and Y. Fu, "An EEG dataset for handwriting imagery decoding of Chinese character strokes and Pinyin single vowels," Scientific Data, 2026. DOI: 10.1038/s41597-026-06708-3
+
+Notes
+
+.. versionadded:: 1.8.0
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Hochenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
+
+Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103. https://doi.org/10.1038/s41597-019-0104-8
+
+---
+Generated by MOABB 1.8.0 (Mother of All BCI Benchmarks)
+https://github.com/NeuroTechX/moabb

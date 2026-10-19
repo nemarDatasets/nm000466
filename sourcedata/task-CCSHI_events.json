@@ -1,0 +1,43 @@
+{
+    "onset": {
+        "Description": "Event onset",
+        "Units": "second"
+    },
+    "duration": {
+        "Description": "Event duration(4.0 seconds corresponds to the duration of mentally simulated handwriting for each stroke type)",
+        "Units": "second"
+    },
+    "trial_type": {
+        "Description": "Type of handwriting imagery event (Chinese character strokes)",
+        "Type": "string",
+        "Levels": {
+            "horizontal('一')": "Imagined writing of '一' (Horizontal stroke)",
+            "vertical('丨')": "Imagined writing of '丨' (Vertical stroke)",
+            "left-falling ('丿') ": "Imagined writing of '丿' (Left-falling stroke)",
+            "right-falling('㇏')": "Imagined writing of '㇏' (Right-falling stroke)",
+            "turning('𠃌')": "Imagined writing of '𠃌' (Turning stroke)"
+        }
+    },
+    "response_time": {
+        "Description": "Response time column not used for this data",
+        "Units": "n/a"
+    },
+    "sample": {
+        "Description": "Event onset expressed as sample number (starting at 0)",
+        "Units": "sample"
+    },
+    "value": {
+        "Description": "Value of event (numerical)",
+        "Levels": {
+            "1": "Imagined writing of '一' (Horizontal stroke)",
+            "2": "Imagined writing of '丨' (Vertical stroke)",
+            "3": "Imagined writing of '丿' (Left-falling stroke)",
+            "4": "Imagined writing of '㇏' (Right-falling stroke)",
+            "5": "Imagined writing of '𠃌' (Turning stroke)"
+        }
+    },
+    "StimulusPresentation": {
+        "Name": "E-Prime",
+        "Version": "3.0"
+    }
+}
