@@ -161,6 +161,10 @@ Documentation
   Funding: National Natural Science Foundation of China (Grant No. 62376112)
   Keywords: handwriting imagery, EEG, BCI, Chinese character strokes, Pinyin vowels
 
+Ethics
+------
+  Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes.
+
 References
 ----------
 F. Wang, Y. Chen, P. Wang, A. Gong, H. Xu, and Y. Fu, "An EEG dataset for handwriting imagery decoding of Chinese character strokes and Pinyin single vowels," Scientific Data, 2026. DOI: 10.1038/s41597-026-06708-3
