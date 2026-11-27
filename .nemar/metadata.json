@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
-  "description": "A 32-channel EEG dataset of handwriting imagery recorded from 21 healthy right-handed adults across two sessions on separate days. Participants imagined writing five Chinese character strokes (CCS-HI) and six Pinyin single vowels (SV-HI) in response to visual cues, yielding 11 classes and about 18,480 trials. The dataset is intended for developing and benchmarking brain-computer interface decoding of imagined handwriting.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSenW32 32-channel Ag/AgCl cap (reference CPz, ground Fpz) and a 0.1-100 Hz hardware band-pass. Each 4 s trial began with a visual cue, and participants imagined the kinesthetic act of writing the cued stroke or vowel. Each task was recorded in two sessions on separate days, and the data are released raw in BDF format.",
+  "description": "This dataset contains 32-channel EEG recordings from 21 healthy adults performing handwriting imagery of Chinese character strokes (5 classes) and Pinyin single vowels (6 classes). Each participant completed two sessions on separate days, with 4-second imagery trials cued visually. The dataset supports decoding research for brain-computer interface communication applications.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSenW32 32-channel Ag/AgCl cap (reference CPz, ground Fpz) and a 0.1-100 Hz hardware band-pass. Participants saw a visual cue and imagined the kinesthetic act of writing the stroke or vowel for 4 s. Each session had two runs, with 200 stroke trials and 240 vowel trials per session.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -93,5 +93,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e15c87b3a3aa569dc858d5a12732ffda8b505d72518eb64aebc7d7349486bf71"
+  "source_hash": "3e82a43ab12b5dc486de5c69576c1219cc81cd32df3607af171383bb14f746b7"
 }
