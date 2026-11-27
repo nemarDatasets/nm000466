@@ -1,47 +1,47 @@
 {
-    "Name": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
-    "BIDSVersion": "1.9.0",
-    "HEDVersion": "8.4.0",
-    "DatasetType": "derivative",
-    "License": "CC-BY-4.0",
-    "Authors": [
-        "Fan Wang",
-        "Yanxiao Chen",
-        "Peng Wang",
-        "Anmin Gong",
-        "Hui Xu",
-        "Yunfa Fu"
-    ],
-    "Funding": [
-        "National Natural Science Foundation of China (Grant No. 62376112)"
-    ],
-    "ReferencesAndLinks": [
-        "https://doi.org/10.6084/m9.figshare.29987758.v4"
-    ],
-    "Keywords": [
-        "handwriting imagery",
-        "EEG",
-        "BCI",
-        "Chinese character strokes",
-        "Pinyin vowels"
-    ],
-    "DatasetDOI": "doi:10.1038/s41597-026-06708-3",
-    "GeneratedBy": [
-        {
-            "CodeURL": "https://github.com/NeuroTechX/moabb",
-            "Name": "moabb",
-            "Description": "Mother of All BCI Benchmarks",
-            "Version": "1.8.0"
-        }
-    ],
-    "SourceDatasets": [
-        {
-            "DOI": "10.1038/s41597-026-06708-3",
-            "URL": "https://doi.org/10.6084/m9.figshare.29987758.v4"
-        }
-    ],
-    "PublicationYear": 2026,
-    "EthicsApprovals": [
-        "Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes."
-    ]
+  "Name": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
+  "BIDSVersion": "1.9.0",
+  "HEDVersion": "8.4.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Fan Wang",
+    "Yanxiao Chen",
+    "Peng Wang",
+    "Anmin Gong",
+    "Hui Xu",
+    "Yunfa Fu"
+  ],
+  "Funding": [
+    "National Natural Science Foundation of China (Grant No. 62376112)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.29987758.v4",
+    "https://doi.org/10.1038/s41597-026-06708-3"
+  ],
+  "Keywords": [
+    "handwriting imagery",
+    "EEG",
+    "BCI",
+    "Chinese character strokes",
+    "Pinyin vowels"
+  ],
+  "GeneratedBy": [
+    {
+      "CodeURL": "https://github.com/NeuroTechX/moabb",
+      "Name": "moabb",
+      "Description": "Mother of All BCI Benchmarks",
+      "Version": "1.8.0"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/_b_EEG_dataset_for_multi-class_Chinese_character_stroke_and_pinyin_vowel_handwriting_imagery_16_subjects_CCS-HI_SV-HI_b_/29987758",
+      "DOI": "doi:10.6084/m9.figshare.29987758.v4"
+    }
+  ],
+  "PublicationYear": 2026,
+  "EthicsApprovals": [
+    "Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes."
+  ]
 }
