@@ -30,14 +30,5 @@
         "Description": "Body height of the participant",
         "Units": "m"
     },
-    "Description": "Participant demographics (healthy).",
-    "group": {
-        "Description": "Group the participant belonged to (e.g., healthy, patients)"
-    },
-    "species": {
-        "Description": "Species of the participant (binomial name)"
-    },
-    "bci_experience": {
-        "Description": "BCI experience level of the participant"
-    }
+    "Description": "Participant demographics (healthy)."
 }
