@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
-  "description": "This dataset contains 32-channel EEG recordings from 21 healthy adults performing handwriting imagery of Chinese character strokes (5 classes) and Pinyin single vowels (6 classes). Each participant completed two sessions on separate days, with 4 s imagery trials cued visually. The dataset supports brain-computer interface research on decoding imagined handwriting for communication.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSenW32 32-channel Ag/AgCl cap (reference CPz, ground Fpz) using a 0.1-100 Hz hardware band-pass. Participants imagined the kinesthetic act of writing a visually cued stroke or vowel for 4 s per trial. Each task was recorded in two sessions with two runs per session, and the data are stored raw in BDF format.",
+  "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
+  "description": "EEG recordings from 21 healthy participants performing handwriting imagery of Chinese character strokes (CCS-HI, 5 classes) and Pinyin single vowels (SV-HI, 6 classes). Each task was recorded in two sessions on separate days using a 32-channel Ag/AgCl cap at 1000 Hz. The dataset supports brain-computer interface research on decoding imagined handwriting, with EEGNet-based within-session benchmarks.",
+  "methods_description": "32-channel EEG was recorded with a Neuracle NeuSenW32 Ag/AgCl cap at 1000 Hz (0.1-100 Hz hardware band-pass, reference CPz, ground Fpz). After a visual cue, participants imagined the kinesthetic act of writing the cued stroke or vowel for 4 s per trial. Each participant completed two sessions on separate days, with 200 CCS-HI and 240 SV-HI trials per session.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,7 +26,10 @@
       "term": "handwriting imagery"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "Chinese character strokes"
@@ -93,5 +96,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "725243c4f86df0cdae0b00b7b0697cbe4e2f166d2f0d429776b0d979bd4bbda9"
+  "source_hash": "0e5bff06f500227a81db56df8833f6f23cd5b5552cbb57fc841e72b7b8039ff7"
 }
