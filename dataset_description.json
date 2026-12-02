@@ -37,11 +37,13 @@
   "SourceDatasets": [
     {
       "URL": "https://figshare.com/articles/dataset/_b_EEG_dataset_for_multi-class_Chinese_character_stroke_and_pinyin_vowel_handwriting_imagery_16_subjects_CCS-HI_SV-HI_b_/29987758",
-      "DOI": "doi:10.6084/m9.figshare.29987758.v4"
+      "DOI": "10.6084/m9.figshare.29987758.v4"
     }
   ],
   "PublicationYear": 2026,
   "EthicsApprovals": [
     "Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes."
-  ]
+  ],
+  "Version": "1.0.2",
+  "DatasetVersion": "1.0.2"
 }
