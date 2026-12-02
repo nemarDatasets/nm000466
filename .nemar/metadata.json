@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
-  "description": "This dataset contains 32-channel EEG recordings from 21 healthy adults performing handwriting imagery of Chinese character strokes (5 classes) and Pinyin single vowels (6 classes). Each participant completed two sessions on separate days, with 4-second imagery trials cued visually. The dataset supports decoding research for brain-computer interface communication applications.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSenW32 32-channel Ag/AgCl cap (reference CPz, ground Fpz) and a 0.1-100 Hz hardware band-pass. Participants saw a visual cue and imagined the kinesthetic act of writing the stroke or vowel for 4 s. Each session had two runs, with 200 stroke trials and 240 vowel trials per session.",
+  "description": "This dataset contains 32-channel EEG recordings from 21 healthy adults performing handwriting imagery of Chinese character strokes (5 classes) and Pinyin single vowels (6 classes). Each participant completed two sessions on separate days, with 4 s imagery trials cued visually. The dataset supports brain-computer interface research on decoding imagined handwriting for communication.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSenW32 32-channel Ag/AgCl cap (reference CPz, ground Fpz) using a 0.1-100 Hz hardware band-pass. Participants imagined the kinesthetic act of writing a visually cued stroke or vowel for 4 s per trial. Each task was recorded in two sessions with two runs per session, and the data are stored raw in BDF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,7 +42,7 @@
     {
       "identifier": "10.1038/s41597-026-06708-3",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.6084/m9.figshare.29987758.v4",
@@ -93,5 +93,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3e82a43ab12b5dc486de5c69576c1219cc81cd32df3607af171383bb14f746b7"
+  "source_hash": "725243c4f86df0cdae0b00b7b0697cbe4e2f166d2f0d429776b0d979bd4bbda9"
 }
