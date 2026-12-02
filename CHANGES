@@ -1,3 +1,8 @@
+1.0.3 2026-12-02
+  - dataset_description.json and README: updated Name and H1 to the author's corrected Figshare v4 title (doi:10.6084/m9.figshare.29987758.v4) and synced Version and DatasetVersion to 1.0.3 (was 1.0.2).
+  - sourcedata/code.zip removed from HEAD (contained four zero-byte placeholder .bdf files causing the Incomplete: corrupt archive flag; authors' example scripts remain at Figshare 10.6084/m9.figshare.29987758.v4; all 21 subject ZIPs and stimuli.zip verified intact via unzip -t).
+  - README: added Conversion section and removed false no-licence boilerplate for this CC-BY-4.0 release.
+
 1.0.2 2026-12-02
   - Enrichment: README H1 title inserted.
   - Enrichment: SourceDatasets DOI bare.

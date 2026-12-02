@@ -1,5 +1,5 @@
 {
-  "Name": "Handwriting imagery of Chinese character strokes and Pinyin single vowels: 32-channel EEG, 21 adults, two sessions (Wang et al. 2026; figshare 29987758)",
+  "Name": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
@@ -44,6 +44,6 @@
   "EthicsApprovals": [
     "Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes."
   ],
-  "Version": "1.0.2",
-  "DatasetVersion": "1.0.2"
+  "Version": "1.0.3",
+  "DatasetVersion": "1.0.3"
 }
