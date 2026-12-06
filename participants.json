@@ -1,34 +1,37 @@
 {
-    "participant_id": {
-        "Description": "Unique participant identifier"
-    },
-    "age": {
-        "Description": "Age of the participant at time of testing",
-        "Units": "years"
-    },
-    "sex": {
-        "Description": "Sex of the participant",
-        "Levels": {
-            "F": "female",
-            "M": "male",
-            "O": "other"
-        }
-    },
-    "hand": {
-        "Description": "Handedness of the participant",
-        "Levels": {
-            "R": "right",
-            "L": "left",
-            "A": "ambidextrous"
-        }
-    },
-    "weight": {
-        "Description": "Body weight of the participant",
-        "Units": "kg"
-    },
-    "height": {
-        "Description": "Body height of the participant",
-        "Units": "m"
-    },
-    "Description": "Participant demographics (healthy)."
+  "participant_id": {
+    "Description": "Participant identifier as used upstream (sub-01 to sub-25; sub-02, sub-04, sub-09 and sub-16 were excluded by the authors)"
+  },
+  "age": {
+    "Description": "Age of the participant in years",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex of the participant, upstream column 'gender'",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "handedness": {
+    "Description": "Handedness; all participants were self-reported right-handers",
+    "Levels": {
+      "R": "right"
+    }
+  },
+  "group": {
+    "Description": "Upstream column 'group': novice or expert. The Data Descriptor describes this as the participant's experience with brain-computer interfaces (BCI)",
+    "Levels": {
+      "novice": "novice",
+      "expert": "expert"
+    }
+  },
+  "education_level": {
+    "Description": "Highest education level as given upstream",
+    "Levels": {
+      "bachelor": "bachelor",
+      "master": "master",
+      "doctorate": "doctorate"
+    }
+  }
 }

@@ -2,20 +2,18 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "EEG recordings from 21 healthy participants performing handwriting imagery of Chinese character strokes (CCS-HI, 5 classes) and Pinyin single vowels (SV-HI, 6 classes). Each task was recorded in two sessions on separate days using a 32-channel Ag/AgCl cap at 1000 Hz. The dataset supports brain-computer interface research on decoding imagined handwriting, with EEGNet-based within-session benchmarks.",
-  "methods_description": "32-channel EEG was recorded with a Neuracle NeuSenW32 Ag/AgCl cap at 1000 Hz (0.1-100 Hz hardware band-pass, reference CPz, ground Fpz). After a visual cue, participants imagined the kinesthetic act of writing the cued stroke or vowel for 4 s per trial. Each participant completed two sessions on separate days, with 200 CCS-HI and 240 SV-HI trials per session.",
+  "description": "Raw 32-channel EEG (1000 Hz, BDF) from 21 healthy participants performing handwriting imagery of Chinese character strokes (CCS-HI, 5 classes) and Pinyin single vowels (SV-HI, 6 classes), two sessions on separate days per participant (84 recordings, 78.14 h). Upstream: figshare 10.6084/m9.figshare.29987758.v4; Data Descriptor 10.1038/s41597-026-06708-3.",
+  "methods_description": "32-channel EEG was recorded with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl electrode cap at 1000 Hz (reference CPz, ground Fpz, impedance below 10 kOhm). Participants imagined writing a cued Chinese character stroke (5 classes) or Hanyu Pinyin single vowel (6 classes) for 4 s per trial. Each participant completed two sessions on separate days (at least 24 hours apart), with 200 CCS-HI trials and 240 SV-HI trials per session. The upstream release is raw: no filtering, interpolation or normalisation was applied.",
   "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
+  "dataset_type": "raw",
   "authors": {
     "Fan Wang": {
       "orcid": "0009-0008-8794-5360"
     },
     "Yanxiao Chen": {},
-    "Peng Wang": {
-      "orcid": "0009-0008-8794-5360"
-    },
+    "Peng Wang": {},
     "Anmin Gong": {},
-    "Hui Xu": {},
+    "Jiaping Xu": {},
     "Yunfa Fu": {}
   },
   "keywords": [
@@ -36,9 +34,6 @@
     },
     {
       "term": "Pinyin vowels"
-    },
-    {
-      "term": "motor imagery"
     }
   ],
   "related_identifiers": [
@@ -61,16 +56,6 @@
       "identifier": "https://nemar.org/dataset/nm000466",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -88,13 +73,10 @@
     "25.31 GB (108 files)"
   ],
   "formats": [
-    ".edf",
+    ".bdf",
     ".json",
     ".md",
-    ".tsv",
-    ".yaml",
-    ".yml",
-    ".zip"
+    ".tsv"
   ],
   "source_hash": "0e5bff06f500227a81db56df8833f6f23cd5b5552cbb57fc841e72b7b8039ff7"
 }

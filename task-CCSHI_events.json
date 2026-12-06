@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Time of the trigger pulse on the Status channel, in seconds from the first sample of the recording (sample divided by 1000).",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the handwriting-imagery phase of the trial, 4 s, as described in the Data Descriptor; the Status channel holds only a short trigger pulse, not the duration.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Index (counting from 0) of the first sample of the trigger pulse in the Status channel; the sampling rate is 1000 Hz."
+  },
+  "trial_type": {
+    "Description": "Which of the five basic Chinese character strokes was cued and imagined",
+    "Levels": {
+      "horizontal": "Imagined writing of the horizontal stroke",
+      "vertical": "Imagined writing of the vertical stroke",
+      "left-falling": "Imagined writing of the left-falling stroke",
+      "right-falling": "Imagined writing of the right-falling stroke",
+      "turning": "Imagined writing of the turning stroke"
+    }
+  },
+  "value": {
+    "Description": "Trigger code on the Status channel, as recorded.",
+    "Levels": {
+      "1": "Imagined writing of the horizontal stroke",
+      "2": "Imagined writing of the vertical stroke",
+      "3": "Imagined writing of the left-falling stroke",
+      "4": "Imagined writing of the right-falling stroke",
+      "5": "Imagined writing of the turning stroke"
+    }
+  }
+}

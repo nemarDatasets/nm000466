@@ -1,0 +1,22 @@
+{
+  "TaskName": "Chinese character stroke handwriting imagery (CCS-HI)",
+  "TaskDescription": "Chinese character stroke handwriting imagery (CCS-HI). After a cue that displayed the writing trajectory of one of five basic Chinese character strokes (horizontal, vertical, left-falling, right-falling, turning), the participant imagined writing that stroke once for 4 s. Trial timeline: 2 s fixation cross with a concurrent auditory cue, 2.8 s task cue, 4 s handwriting imagery, 3 s rest (11.8 s). A session held 4 runs of 50 trials (200 trials, 40 per stroke) with a mandatory 120 s rest between runs; the runs of one session are stored in one recording file.",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CPz",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "10-10 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSenW",
+  "CapManufacturersModelName": "32-channel Ag/AgCl electrode cap",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2852.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

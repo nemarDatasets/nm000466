@@ -1,197 +1,54 @@
 # EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)
 
-Wang2026Handwriting
-===================
+## What this dataset is
 
-Chinese handwriting imagery dataset (CCS-HI / SV-HI) from Wang et al. 2026 (cognitive paradigm).
+This dataset holds raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults who imagined writing Chinese character strokes and Hanyu Pinyin single vowels (handwriting imagery, HI) for brain-computer interface research. It is a copy of the BIDS release published by the authors on Figshare as "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)", version 4 (published 2025-12-21, record modified 2026-03-07), DOI 10.6084/m9.figshare.29987758.v4 (https://doi.org/10.6084/m9.figshare.29987758.v4). The dataset is described in the Data Descriptor Wang, F., Chen, Y., Wang, P., Gong, A., Xu, J. & Fu, Y., "An EEG dataset for handwriting imagery decoding of Chinese character strokes and Pinyin single vowels", Scientific Data 13, 332 (2026), https://doi.org/10.1038/s41597-026-06708-3. `Authors` in dataset_description.json are the six authors of the Data Descriptor. The Figshare record lists only Fan Wang as creator, and the upstream dataset_description.json names five authors (without Jiaping Xu); the Figshare record itself asks users to cite both the dataset and the article.
 
-Dataset Overview
-----------------
-  Code: Wang2026Handwriting
-  Paradigm: cognitive
-  DOI: 10.1038/s41597-026-06708-3
-  Subjects: 21
-  Sessions per subject: 2
-  Events: horizontal=1, vertical=2, left_falling=3, right_falling=4, turning=5, a=11, o=12, e=13, i=14, u=15, v=16
-  Trial interval: [0.0, 3.999] s
-  Runs per session: 2
-  File format: BDF
+## Contents
 
-Acquisition
------------
-  Sampling rate: 1000.0 Hz
-  Number of channels: 32
-  Channel types: eeg=32
-  Channel names: Fp1, Fp2, Fz, F3, F4, F7, F8, FC1, FC2, FC3, FC4, FC5, FC6, Cz, C3, C4, T7, T8, CP1, CP2, CP5, CP6, Pz, P3, P4, P7, P8, PO3, PO4, Oz, O1, O2
-  Montage: standard_1005
-  Hardware: Neuracle NeuSenW32 32-channel Ag/AgCl cap
-  Reference: CPz
-  Ground: Fpz
-  Sensor type: Ag/AgCl
-  Line frequency: 50.0 Hz
+- 21 participants (13 male, 8 female; age 22 to 32 years, median 25; all self-reported right-handed). Participant labels are the upstream ones, `sub-01` to `sub-25`. The Data Descriptor says 25 people were recruited and that sub-02, sub-04, sub-09 and sub-16 were excluded by the authors for data quality, so those four labels do not exist and 21 folders remain, as in the Figshare release.
+- 84 recordings: 21 participants x 2 sessions (`ses-01`, `ses-02`) x 2 tasks. Each recording is one continuous BDF file (`*_eeg.bdf`, 33 signals: 32 EEG channels plus a `Status` trigger channel, 1000 Hz) with its `_eeg.json`, `_channels.tsv` and `_events.tsv`. The 84 files add up to 78.135 hours (281,286 s, summed from the BDF headers: 34.21 h of CCS-HI in 42 files, 43.92 h of SV-HI in 42 files; single recordings last 2,501 to 4,815 s), about 28 GB.
+- `participants.tsv` and `participants.json` (age, sex, handedness, group, education level), `electrodes.tsv` and `coordsystem.json` (32 electrode positions, millimetres, copied from upstream), `task-CCSHI_events.json` and `task-SVHI_events.json`.
+- `group` in `participants.tsv` is the upstream column with the values `novice` (14 participants) and `expert` (7 participants). The Data Descriptor reports 7 participants with prior BCI experience and 14 BCI-naive participants, which is how this column is read here.
 
-Participants
-------------
-  Number of subjects: 21
-  Health status: healthy
-  Age: mean=25.761904761904763, min=22, max=32
-  Gender distribution: male=13, female=8
-  Handedness: {'right': 21}
-  BCI experience: mixed (expert and novice groups)
+## Task labels
 
-Experimental Protocol
----------------------
-  Paradigm: cognitive
-  Task type: handwriting_imagery
-  Number of classes: 11
-  Class labels: horizontal, vertical, left_falling, right_falling, turning, a, o, e, i, u, v
-  Trial duration: 4.0 s
-  Study design: Two handwriting-imagery tasks: Chinese character strokes (CCS-HI, 5 classes) and Pinyin single vowels (SV-HI, 6 classes); each task recorded in two sessions on separate days
-  Study domain: communication
-  Feedback type: none
-  Stimulus type: visual cue (stroke or vowel to imagine writing)
-  Stimulus modalities: visual
-  Primary modality: visual
-  Synchronicity: synchronous
-  Mode: offline
-  Training/test split: False
-  Instructions: Subjects imagined the kinesthetic act of writing the cued Chinese character stroke or Pinyin vowel for the duration of the 4 s trial.
+- `task-CCSHI`: Chinese character stroke handwriting imagery (CCS-HI). After a cue showing the writing trajectory of one of five basic strokes (horizontal, vertical, left-falling, right-falling, turning), the participant imagined writing that stroke once for 4 s. Trial timeline from the Data Descriptor: 2 s fixation cross with an auditory cue, 2.8 s task cue, 4 s imagery, 3 s rest (11.8 s). A session has 4 runs of 50 trials (200 trials, 40 per stroke) with a mandatory 120 s rest between runs.
+- `task-SVHI`: Pinyin single vowel handwriting imagery (SV-HI). Same design with six vowels (a, o, e, i, u, u-umlaut), a 3.2 s task cue (12.2 s per trial), 5 runs of 48 trials per session (240 trials, 40 per vowel).
+- The runs of a session are stored in one file, so there is no `run` entity. `ses-01` and `ses-02` are the upstream session folders.
 
-HED Event Annotations
----------------------
-  Schema: HED 8.4.0 | Browse: https://www.hedtags.org/hed-schema-browser
+## Raw or preprocessed, and what was changed
 
-  horizontal
-    ├─ Sensory-event
-    └─ Label/horizontal
+- The recordings are raw. The Data Descriptor states that the release is "in its raw form" with no filtering, interpolation or normalisation, and that its own pipeline (1 to 40 Hz band-pass, 50 Hz notch, bad-channel interpolation, downsampling from 1000 to 250 Hz, z-scoring) was applied only inside the authors' model-training code. Acquisition and deposited sampling rate are both 1000 Hz. The BDF headers contain no filter settings (the prefiltering field reads "LP: NaN Hz; HP: NaN Hz; Notch: NaN"), so `HardwareFilters` and `SoftwareFilters` are `n/a`: no filter is documented anywhere in the record, paper or files.
+- Format: the 84 deposited recordings are BDF (BioSemi 24-bit format, written by the Neuracle acquisition software), the same format as upstream. Earlier releases of this NEMAR dataset (up to 1.0.3) held EDF conversions with different session and task labels; release 1.0.4 replaces them with the upstream BDF files, and no EDF file remains.
+- The BDF files are byte-identical to the upstream files except for the identification fields of the 256-byte header: the patient field (which upstream held as "X X 13-May-1951 Anonymous") was replaced by "X X X X", the recording field (which held the acquisition date) by "Startdate 01-JAN-2025 X X X", and the start date by 01.01.25. The start time of day, the signal headers and all sample data were not changed. The upstream recordings were made in 2025.
+- `*_eeg.json`, `*_channels.tsv` and `*_events.tsv` were rewritten for this dataset from the recordings and the Data Descriptor (see below); the root `dataset_description.json`, README and CHANGES are new.
+- Channels: 32 EEG channels (Fp1, Fp2, Fz, F3, F4, F7, F8, FC1, FC2, FC3, FC4, FC5, FC6, Cz, C3, C4, T7, T8, CP1, CP2, CP5, CP6, Pz, P3, P4, P7, P8, PO3, PO4, Oz, O1, O2) in microvolts, referenced to CPz, ground Fpz, plus `Status` typed as a trigger channel. The `status` and `status_description` columns of `channels.tsv` are the upstream annotations: in 7 of the 84 recordings (sub-05 ses-01 both tasks and ses-02 SV-HI, sub-07 ses-01 both tasks, sub-14 ses-02 CCS-HI, sub-19 ses-02 SV-HI) one channel, CP1 or CP2, is marked bad with the reason "Low correlation with other channels". Bad channels were not interpolated or removed.
+- Hardware, from the Data Descriptor: Neuracle NeuSenW amplifier with a 32-channel Ag/AgCl cap, 10-10 positions, impedance below 10 kOhm. The 50 Hz power-line frequency is taken from the upstream sidecars.
+- Header scale: the physical range stated in the BDF header differs between recordings (about 0.3 to 1.0 microvolt per count in most). Three SV-HI recordings (sub-01 ses-01, sub-01 ses-02, sub-11 ses-02) state a range of -375000 to 375000 microvolts, about 11.4 microvolts per count; in these three files consecutive samples are identical for 74 to 82 % of sample pairs, against at most 27 % in every other recording. The values were left as written and the three sidecars carry a `HeaderScaleNote`.
 
-  vertical
-    ├─ Sensory-event
-    └─ Label/vertical
+## Events
 
-  left_falling
-    ├─ Sensory-event
-    └─ Label/left_falling
+- `events.tsv` was rebuilt from the `Status` channel of each recording: every trial is marked by one trigger pulse whose value is the class code (1 to 5 in CCS-HI, 1 to 6 in SV-HI), and `onset` is the first sample of the pulse divided by 1000. Consecutive samples with the same code count as one pulse. `duration` is 4.0 s, the imagery period stated in the Data Descriptor (the recording itself holds only the pulse). `trial_type` uses the class names of the upstream events files (horizontal, vertical, left-falling, right-falling, turning; a, o, e, i, u, and v for u-umlaut, which upstream writes as "v(/ü/)"); `value` is the trigger code as recorded.
+- The event tables hold 18,427 trials: 8,362 CCS-HI and 10,065 SV-HI. This is 18,480 (the 21 x 2 x (200 + 240) of the design) minus the two shortfalls reported in the Data Descriptor: sub-06 ses-02 SV-HI has 225 trials (trigger synchronisation error) and sub-13 ses-02 CCS-HI has 162 trials (participant fatigue). Every recording has the same number of events and the same trigger codes as the upstream `events.tsv`; onsets agree with the upstream onsets to within 1 ms.
+- The event dictionaries describe only the documented codes, taken from the upstream `task-*_events.json`.
 
-  right_falling
-    ├─ Sensory-event
-    └─ Label/right_falling
+## Sessions
 
-  turning
-    ├─ Sensory-event
-    └─ Label/turning
+The Data Descriptor says each participant completed two sessions on separate days, at least 24 hours apart. The labels `ses-01` and `ses-02` are the upstream folder names and were kept. The acquisition dates were reset in the deposited headers (see above), so the interval cannot be checked in this dataset. In the upstream headers, the two recordings of the same participant and task started less than 24 hours apart in 41 of the 42 participant-task pairs, and in 22 of those pairs the second recording started before the first had ended. The trial sequences of the two recordings of a pair differ, so they are separate recordings, but the header clocks do not support the statement that every pair was recorded on separate days. This is reported as found and was not corrected.
 
-  a
-    ├─ Sensory-event
-    └─ Label/a
+## What was left out
 
-  o
-    ├─ Sensory-event
-    └─ Label/o
+The Figshare v4 record holds 33 files: the root metadata files, 21 per-participant ZIP archives (the BIDS data used here), `stimuli.zip` and `code.zip`. Not deposited here: `stimuli.zip` (11 cue animations as .mp4 and two beep .wav files) and `code.zip` (the authors' EEGNet notebooks and a conversion script, plus placeholder files of zero bytes), because archives, videos and notebooks are not part of the recording data; both remain at the Figshare DOI above. The upstream README, LICENSE, CHANGES and dataset_description.json were replaced by this dataset's own files; the upstream per-recording sidecars were rewritten as described. All 84 recordings of the 21 per-participant archives are deposited. No participant, recording or trial was excluded by this conversion.
 
-  e
-    ├─ Sensory-event
-    └─ Label/e
+## Licence
 
-  i
-    ├─ Sensory-event
-    └─ Label/i
+CC-BY-4.0. The DataCite record of 10.6084/m9.figshare.29987758.v4 gives "Creative Commons Attribution 4.0 International", and the Data Descriptor is published under CC BY 4.0. The upstream deposit's own README and LICENSE files say CC0; this dataset applies the licence of the record, CC BY 4.0, which requires attribution to the authors.
 
-  u
-    ├─ Sensory-event
-    └─ Label/u
+## Ethics
 
-  v
-    ├─ Sensory-event
-    └─ Label/v
+From the Data Descriptor (Methods, Participants), quoted in `EthicsApprovals` without changes: "This study was approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026). All procedures were conducted in strict accordance with the Declaration of Helsinki (2013 revision) and China’s Measures for the Ethical Review of Biomedical Research Involving Humans." The paper adds that all participants gave written informed consent authorising the use of their anonymised data for research.
 
-Paradigm-Specific Parameters
-----------------------------
-  Detected paradigm: cognitive
-  Imagery tasks: horizontal, vertical, left_falling, right_falling, turning
-  Imagery duration: 4.0 s
+## Source and version
 
-Data Structure
---------------
-  Trials: 18480
-  Trials context: 21 subjects x 2 sessions x (200 CCS-HI + 240 SV-HI trials) = 18,480 trials at the protocol's standard counts; two sessions carry fewer valid trials as released (sub-06 session 2 SV-HI: 225, sub-13 session 2 CCS-HI: 162)
-
-Preprocessing
--------------
-  Data state: raw
-  Preprocessing applied: False
-  Highpass filter: 0.1 Hz
-  Lowpass filter: 100.0 Hz
-  Filter type: hardware
-  Epoch window: [0.0, 4.0]
-  Notes: Recorded with a 0.1-100 Hz hardware band-pass; the release applies no software filter.
-
-Signal Processing
------------------
-  Classifiers: EEGNet
-  Frequency bands: mu_beta=[8.0, 30.0] Hz
-
-Cross-Validation
-----------------
-  Method: 10-fold
-  Folds: 10
-  Evaluation type: within_session
-
-BCI Application
----------------
-  Applications: communication
-  Environment: laboratory
-  Online feedback: False
-
-Tags
-----
-  Pathology: healthy
-  Modality: cognitive
-  Type: cognitive
-
-Documentation
--------------
-  DOI: 10.1038/s41597-026-06708-3
-  License: CC-BY-4.0
-  Investigators: Fan Wang, Yanxiao Chen, Peng Wang, Anmin Gong, Hui Xu, Yunfa Fu
-  Senior author: Yunfa Fu
-  Institution: Minjiang University
-  Country: CN
-  Repository: figshare
-  Data URL: https://doi.org/10.6084/m9.figshare.29987758.v4
-  Publication year: 2026
-  Funding: National Natural Science Foundation of China (Grant No. 62376112)
-  Keywords: handwriting imagery, EEG, BCI, Chinese character strokes, Pinyin vowels
-
-Ethics
-------
-  Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes.
-
-References
-----------
-F. Wang, Y. Chen, P. Wang, A. Gong, H. Xu, and Y. Fu, "An EEG dataset for handwriting imagery decoding of Chinese character strokes and Pinyin single vowels," Scientific Data, 2026. DOI: 10.1038/s41597-026-06708-3
-
-Notes
-
-.. versionadded:: 1.8.0
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Hochenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
-
-Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103. https://doi.org/10.1038/s41597-019-0104-8
-
----
-Generated by MOABB 1.8.0 (Mother of All BCI Benchmarks)
-https://github.com/NeuroTechX/moabb
-
-## Conversion
-
-- Converted from Figshare v4 (`doi:10.6084/m9.figshare.29987758.v4`, 21 subjects, two sessions each, 84 BDF recordings) via MOABB 1.8.0 (`Wang2026Handwriting`).
-- Source archives in `sourcedata/`: all 21 subject ZIPs (`sub-01.zip`..`sub-25.zip`) and `stimuli.zip` pass `unzip -t` integrity checks with zero errors. In version 1.0.3, `sourcedata/code.zip` was removed from HEAD because it contained four zero-byte placeholder `.bdf` files (`A01E.bdf`, `A01T.bdf`, 0 bytes) that triggered the scanner's `Incomplete: corrupt` flag; the authors' example EEGNet scripts remain available at Figshare `10.6084/m9.figshare.29987758.v4`.
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0, matching Figshare v4 release 10.6084/m9.figshare.29987758.v4 (CC-BY-4.0).
-- Ethics approvals recorded in dataset_description.json: Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes.
-
-## At a glance
-
-- 21 participant(s); 2 session(s) per participant; 84 BDF EEG recording(s) (32 channels, 1000 Hz); task(s): CCSHI, SVHI (conversion is signal-identical; details in Conversion above).
+Converted from Figshare version 4, https://doi.org/10.6084/m9.figshare.29987758.v4, title as given by the authors in that version (version 4 changed the title from "16 subjects" to "21 subjects" to match the content added in version 3).

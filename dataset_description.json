@@ -1,24 +1,24 @@
 {
   "Name": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
   "BIDSVersion": "1.9.0",
-  "HEDVersion": "8.4.0",
-  "DatasetType": "derivative",
+  "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
     "Fan Wang",
     "Yanxiao Chen",
     "Peng Wang",
     "Anmin Gong",
-    "Hui Xu",
+    "Jiaping Xu",
     "Yunfa Fu"
   ],
   "Funding": [
     "National Natural Science Foundation of China (Grant No. 62376112)"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.29987758.v4",
-    "https://doi.org/10.1038/s41597-026-06708-3"
+    "https://doi.org/10.1038/s41597-026-06708-3",
+    "https://doi.org/10.6084/m9.figshare.29987758.v4"
   ],
+  "HowToAcknowledge": "Cite the dataset (Wang, Fan (2025). EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI). figshare. Dataset. https://doi.org/10.6084/m9.figshare.29987758.v4) and the Data Descriptor (Wang, F., Chen, Y., Wang, P., Gong, A., Xu, J. & Fu, Y. An EEG dataset for handwriting imagery decoding of Chinese character strokes and Pinyin single vowels. Sci. Data 13, 332 (2026). https://doi.org/10.1038/s41597-026-06708-3).",
   "Keywords": [
     "handwriting imagery",
     "EEG",
@@ -28,22 +28,20 @@
   ],
   "GeneratedBy": [
     {
-      "CodeURL": "https://github.com/NeuroTechX/moabb",
-      "Name": "moabb",
-      "Description": "Mother of All BCI Benchmarks",
-      "Version": "1.8.0"
+      "Name": "Neuracle Acquisition Software",
+      "Description": "Recording software named in the upstream dataset_description.json; the .bdf files in this deposit are the upstream files with only the identification fields of the header rewritten (see README)."
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://figshare.com/articles/dataset/_b_EEG_dataset_for_multi-class_Chinese_character_stroke_and_pinyin_vowel_handwriting_imagery_16_subjects_CCS-HI_SV-HI_b_/29987758",
-      "DOI": "10.6084/m9.figshare.29987758.v4"
+      "URL": "https://doi.org/10.6084/m9.figshare.29987758.v4",
+      "DOI": "10.6084/m9.figshare.29987758.v4",
+      "Version": "v4"
     }
   ],
-  "PublicationYear": 2026,
   "EthicsApprovals": [
-    "Approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026) in accordance with the Declaration of Helsinki (2013 revision). All participants provided written informed consent prior to data collection authorizing the use of their anonymized data for research purposes."
+    "This study was approved by the Ethics Committee of Kunming University of Science and Technology (Approval No.: KMUST-MEC-2023-026). All procedures were conducted in strict accordance with the Declaration of Helsinki (2013 revision) and China’s Measures for the Ethical Review of Biomedical Research Involving Humans."
   ],
-  "Version": "1.0.3",
-  "DatasetVersion": "1.0.3"
+  "Version": "1.0.4",
+  "DatasetVersion": "1.0.4"
 }

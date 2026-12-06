@@ -1,0 +1,22 @@
+{
+  "TaskName": "Pinyin single vowel handwriting imagery (SV-HI)",
+  "TaskDescription": "Pinyin single vowel handwriting imagery (SV-HI). After a cue that displayed the writing trajectory of one of six Hanyu Pinyin single vowels (a, o, e, i, u, u-umlaut), the participant imagined writing that vowel once for 4 s. Trial timeline: 2 s fixation cross with a concurrent auditory cue, 3.2 s task cue, 4 s handwriting imagery, 3 s rest (12.2 s). A session held 5 runs of 48 trials (240 trials, 40 per vowel) with a mandatory 120 s rest between runs; the runs of one session are stored in one recording file.",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CPz",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "10-10 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSenW",
+  "CapManufacturersModelName": "32-channel Ag/AgCl electrode cap",
+  "RecordingType": "continuous",
+  "RecordingDuration": 3660.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

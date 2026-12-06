@@ -1,3 +1,10 @@
+1.0.4 2026-12-06
+  - Replaced the 84 EDF recordings of version 1.0.3 by the authors' original BDF recordings from Figshare v4 (doi:10.6084/m9.figshare.29987758.v4); the earlier EDF files were conversions of them, and the README had called them BDF. No EDF file remains.
+  - Session and task labels now follow the upstream folders: ses-01 and ses-02, task-CCSHI and task-SVHI (the earlier tree used ses-0/ses-1, a generic task label and acq/run entities). Sidecars, channels.tsv (Status channel typed as trigger, bad channels from the upstream annotations) and events.tsv (rebuilt from the Status channel) were rewritten; participants.tsv now has upstream age, sex, handedness, group and education level.
+  - BDF headers: patient and recording identification fields blanked and the start date set to 1 January of the recording year; sample data unchanged.
+  - Removed the sourcedata/ directory (upstream ZIP archives, stimuli, code) and the Wang2026Handwriting metadata file; the upstream archives remain at the Figshare DOI.
+  - DatasetType is raw (no filtering or resampling was applied upstream or here). EthicsApprovals is now the exact wording of the Data Descriptor. Authors are the six authors of the Data Descriptor (the earlier list gave one author's name wrongly as Hui Xu; the Data Descriptor gives Jiaping Xu). README rewritten.
+
 1.0.3 2026-12-02
   - dataset_description.json and README: updated Name and H1 to the author's corrected Figshare v4 title (doi:10.6084/m9.figshare.29987758.v4) and synced Version and DatasetVersion to 1.0.3 (was 1.0.2).
   - sourcedata/code.zip removed from HEAD (contained four zero-byte placeholder .bdf files causing the Incomplete: corrupt archive flag; authors' example scripts remain at Figshare 10.6084/m9.figshare.29987758.v4; all 21 subject ZIPs and stimuli.zip verified intact via unzip -t).

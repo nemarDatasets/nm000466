@@ -1,0 +1,5 @@
+{
+  "EEGCoordinateSystem": "Other",
+  "EEGCoordinateSystemDescription": "Electrode coordinates exactly as given in the upstream electrodes.tsv (32 electrodes, 10-10 layout). The upstream coordsystem.json calls the system 'standard_1005' (extended 10-20 / 10-10 layout with 32 EEG channels) and gives millimetres as unit; the axis orientation and origin are not documented upstream.",
+  "EEGCoordinateUnits": "mm"
+}
