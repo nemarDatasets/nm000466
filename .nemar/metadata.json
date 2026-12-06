@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults who imagined handwriting Chinese character strokes (five classes) and Hanyu Pinyin single vowels (six classes), for brain-computer interface research. Each participant completed two sessions on separate days for each of the two tasks, giving 84 continuous BDF recordings with trigger-derived event tables. The dataset supports decoding of handwriting imagery and includes participant groups with and without prior BCI experience.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz with ground at Fpz. In each trial, participants saw a fixation cross with an auditory cue, then a task cue showing the writing trajectory, and then imagined writing the stroke or vowel for 4 s, followed by rest. Chinese character stroke sessions had 4 runs of 50 trials, and Pinyin vowel sessions had 5 runs of 48 trials. Trial onsets were derived from the Status trigger channel.",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of five basic Chinese character strokes and six Hanyu Pinyin single vowels. Each participant completed two sessions on separate days for both tasks (CCS-HI and SV-HI), yielding 84 recordings and 18,427 trials. The dataset supports brain-computer interface research on decoding imagined handwriting.",
+  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz. In each trial, participants viewed a cue showing a stroke or vowel writing trajectory and imagined writing it for 4 s. A session comprised 4 runs of 50 trials for strokes or 5 runs of 48 trials for vowels. Events were derived from the Status trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,23 +23,22 @@
       "term": "EEG"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
+      "term": "BCI"
+    },
+    {
+      "term": "handwriting imagery"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "Handwriting",
       "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Imagination",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "handwriting imagery"
     },
     {
       "term": "Chinese character strokes"
@@ -49,15 +48,6 @@
     },
     {
       "term": "motor imagery"
-    },
-    {
-      "term": "BCI"
-    },
-    {
-      "term": "imagined handwriting decoding"
-    },
-    {
-      "term": "multi-class classification"
     }
   ],
   "related_identifiers": [
@@ -102,5 +92,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f50bb8ec83ac533de002b6d9aeb37fe95cfe55839ed5bf806e3ea102734e8342"
+  "source_hash": "8e3c9e3571d496e365e95e4b9f9b97c298303789a7d232cf4c84547648c68db2"
 }
