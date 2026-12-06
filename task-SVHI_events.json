@@ -1,14 +1,17 @@
 {
   "onset": {
     "Description": "Time of the trigger pulse on the Status channel, in seconds from the first sample of the recording (sample divided by 1000).",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "Length of the handwriting-imagery phase of the trial, 4 s, as described in the Data Descriptor; the Status channel holds only a short trigger pulse, not the duration.",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "sample": {
-    "Description": "Index (counting from 0) of the first sample of the trigger pulse in the Status channel; the sampling rate is 1000 Hz."
+    "Description": "Index (counting from 0) of the first sample of the trigger pulse in the Status channel; the sampling rate is 1000 Hz.",
+    "LongName": "Event sample"
   },
   "trial_type": {
     "Description": "Which of the six Hanyu Pinyin single vowels was cued and imagined",
@@ -19,7 +22,8 @@
       "i": "Imagined writing of the vowel i",
       "u": "Imagined writing of the vowel u",
       "v": "Imagined writing of the vowel u-umlaut (upstream labels this class v(/ü/))"
-    }
+    },
+    "LongName": "Event category"
   },
   "value": {
     "Description": "Trigger code on the Status channel, as recorded.",
@@ -30,6 +34,7 @@
       "4": "Imagined writing of the vowel i",
       "5": "Imagined writing of the vowel u",
       "6": "Imagined writing of the vowel u-umlaut (upstream labels this class v(/ü/))"
-    }
+    },
+    "LongName": "Event marker value"
   }
 }

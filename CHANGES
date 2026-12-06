@@ -1,3 +1,6 @@
+1.0.5 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+
 1.0.4 2026-12-06
   - Replaced the 84 EDF recordings of version 1.0.3 by the authors' original BDF recordings from Figshare v4 (doi:10.6084/m9.figshare.29987758.v4); the earlier EDF files were conversions of them, and the README had called them BDF. No EDF file remains.
   - Session and task labels now follow the upstream folders: ses-01 and ses-02, task-CCSHI and task-SVHI (the earlier tree used ses-0/ses-1, a generic task label and acq/run entities). Sidecars, channels.tsv (Status channel typed as trigger, bad channels from the upstream annotations) and events.tsv (rebuilt from the Status channel) were rewritten; participants.tsv now has upstream age, sex, handedness, group and education level.
