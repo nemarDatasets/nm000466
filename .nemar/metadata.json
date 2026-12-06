@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG (1000 Hz, BDF) from 21 healthy participants performing handwriting imagery of Chinese character strokes (CCS-HI, 5 classes) and Pinyin single vowels (SV-HI, 6 classes), two sessions on separate days per participant (84 recordings, 78.14 h). Upstream: figshare 10.6084/m9.figshare.29987758.v4; Data Descriptor 10.1038/s41597-026-06708-3.",
-  "methods_description": "32-channel EEG was recorded with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl electrode cap at 1000 Hz (reference CPz, ground Fpz, impedance below 10 kOhm). Participants imagined writing a cued Chinese character stroke (5 classes) or Hanyu Pinyin single vowel (6 classes) for 4 s per trial. Each participant completed two sessions on separate days (at least 24 hours apart), with 200 CCS-HI trials and 240 SV-HI trials per session. The upstream release is raw: no filtering, interpolation or normalisation was applied.",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults who imagined handwriting Chinese character strokes (five classes) and Hanyu Pinyin single vowels (six classes), for brain-computer interface research. Each participant completed two sessions on separate days for each of the two tasks, giving 84 continuous BDF recordings with trigger-derived event tables. The dataset supports decoding of handwriting imagery and includes participant groups with and without prior BCI experience.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz with ground at Fpz. In each trial, participants saw a fixation cross with an auditory cue, then a task cue showing the writing trajectory, and then imagined writing the stroke or vowel for 4 s, followed by rest. Chinese character stroke sessions had 4 runs of 50 trials, and Pinyin vowel sessions had 5 runs of 48 trials. Trial onsets were derived from the Status trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,7 +11,9 @@
       "orcid": "0009-0008-8794-5360"
     },
     "Yanxiao Chen": {},
-    "Peng Wang": {},
+    "Peng Wang": {
+      "orcid": "0009-0008-8794-5360"
+    },
     "Anmin Gong": {},
     "Jiaping Xu": {},
     "Yunfa Fu": {}
@@ -21,19 +23,41 @@
       "term": "EEG"
     },
     {
-      "term": "handwriting imagery"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Handwriting",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "handwriting imagery"
     },
     {
       "term": "Chinese character strokes"
     },
     {
       "term": "Pinyin vowels"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "BCI"
+    },
+    {
+      "term": "imagined handwriting decoding"
+    },
+    {
+      "term": "multi-class classification"
     }
   ],
   "related_identifiers": [
@@ -70,13 +94,13 @@
     "eeg"
   ],
   "sizes": [
-    "25.31 GB (108 files)"
+    "51.25 GB (192 files)"
   ],
   "formats": [
     ".bdf",
     ".json",
-    ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0e5bff06f500227a81db56df8833f6f23cd5b5552cbb57fc841e72b7b8039ff7"
+  "source_hash": "f50bb8ec83ac533de002b6d9aeb37fe95cfe55839ed5bf806e3ea102734e8342"
 }
