@@ -1,3 +1,8 @@
+1.0.6 2026-12-11
+  - Verified all 84 deposited recordings are BioSemi 24-bit BDF files (*_eeg.bdf, 32 EEG + 1 Status trigger channel at 1000 Hz, 78.135 h, 0 .edf files) from Figshare v4 (doi:10.6084/m9.figshare.29987758.v4) with anonymised 256-byte identification headers, addressing NEMAR reviews UID 220036 and UID 221402.
+  - Added 4-file sanitized derivatives/neuralreport/ QC summary and .gitattributes keeping text/JSON/TSV/HTML/MD files in regular Git.
+  - Synced Version and DatasetVersion in dataset_description.json to 1.0.6 (was Version 1.0.5 / DatasetVersion 1.0.4) and refreshed .nemar/metadata.json.
+
 1.0.5 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
 

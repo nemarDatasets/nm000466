@@ -9,6 +9,7 @@ This dataset holds raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults
 - 21 participants (13 male, 8 female; age 22 to 32 years, median 25; all self-reported right-handed). Participant labels are the upstream ones, `sub-01` to `sub-25`. The Data Descriptor says 25 people were recruited and that sub-02, sub-04, sub-09 and sub-16 were excluded by the authors for data quality, so those four labels do not exist and 21 folders remain, as in the Figshare release.
 - 84 recordings: 21 participants x 2 sessions (`ses-01`, `ses-02`) x 2 tasks. Each recording is one continuous BDF file (`*_eeg.bdf`, 33 signals: 32 EEG channels plus a `Status` trigger channel, 1000 Hz) with its `_eeg.json`, `_channels.tsv` and `_events.tsv`. The 84 files add up to 78.135 hours (281,286 s, summed from the BDF headers: 34.21 h of CCS-HI in 42 files, 43.92 h of SV-HI in 42 files; single recordings last 2,501 to 4,815 s), about 28 GB.
 - `participants.tsv` and `participants.json` (age, sex, handedness, group, education level), `electrodes.tsv` and `coordsystem.json` (32 electrode positions, millimetres, copied from upstream), `task-CCSHI_events.json` and `task-SVHI_events.json`.
+- `derivatives/neuralreport/`: 4-file sanitized NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`) verifying all 21 participants and 84 BioSemi 24-bit BDF recordings (78.135 h).
 - `group` in `participants.tsv` is the upstream column with the values `novice` (14 participants) and `expert` (7 participants). The Data Descriptor reports 7 participants with prior BCI experience and 14 BCI-naive participants, which is how this column is read here.
 
 ## Task labels
@@ -51,4 +52,4 @@ From the Data Descriptor (Methods, Participants), quoted in `EthicsApprovals` wi
 
 ## Source and version
 
-Converted from Figshare version 4, https://doi.org/10.6084/m9.figshare.29987758.v4, title as given by the authors in that version (version 4 changed the title from "16 subjects" to "21 subjects" to match the content added in version 3).
+Deposited from Figshare version 4, https://doi.org/10.6084/m9.figshare.29987758.v4 (creator: Fan Wang; title: "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)"; raw DataCite title field: `<b>EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI &amp; SV-HI)</b>`; version 4 updated the title from "16 subjects" to "21 subjects" to match the 21-participant release). All 84 deposited recordings are verified BioSemi 24-bit `.bdf` files (`0` `.edf` files remain after version 1.0.4 replaced the earlier 1.0.3 EDF conversions with the header-anonymised upstream Figshare v4 BDF recordings).
