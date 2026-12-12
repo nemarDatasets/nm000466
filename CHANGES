@@ -1,3 +1,6 @@
+1.0.7 2026-12-12
+  - Aligned Authors with the single creator of the pinned Figshare version 4 record; retained the article citation in README.
+
 1.0.6 2026-12-11
   - Verified all 84 deposited recordings are BioSemi 24-bit BDF files (*_eeg.bdf, 32 EEG + 1 Status trigger channel at 1000 Hz, 78.135 h, 0 .edf files) from Figshare v4 (doi:10.6084/m9.figshare.29987758.v4) with anonymised 256-byte identification headers, addressing NEMAR reviews UID 220036 and UID 221402.
   - Added 4-file sanitized derivatives/neuralreport/ QC summary and .gitattributes keeping text/JSON/TSV/HTML/MD files in regular Git.
