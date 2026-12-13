@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of five Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI), intended for brain-computer interface research. Each participant completed two sessions of both tasks, giving 84 continuous BDF recordings (about 78 hours) and 18,427 labelled trials. The data are provided in BIDS format with events rebuilt from the trigger channel and a derivative quality-control report.",
-  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm), referenced to CPz with ground at Fpz, at 1000 Hz. Each trial included a fixation cross with auditory cue, a task cue showing the writing trajectory, 4 s of imagined handwriting and a rest period. Sessions comprised 4 runs of 50 trials (CCS-HI) or 5 runs of 48 trials (SV-HI).",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of Chinese character strokes (five classes) and Hanyu Pinyin single vowels (six classes) for brain-computer interface research. Each participant completed two sessions of both tasks, yielding 84 continuous BDF recordings (about 78 hours) with trigger-derived event annotations. The dataset supports decoding of imagined handwriting in multi-class BCI studies.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz. In each trial a fixation cross with auditory cue and a task cue were followed by 4 s of imagined writing of a stroke or vowel, then rest. Each session comprised 200 stroke trials (4 runs) or 240 vowel trials (5 runs).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,6 +36,10 @@
     },
     {
       "term": "motor imagery"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -82,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "54b5d8593210d6560d11f83e716d8a571305a8bc444aabae5244d72a61733bda"
+  "source_hash": "e7410fa3e196783fa85c0792e1aa06a7e2a364776b60a5b4614809975fb7ccd8"
 }
