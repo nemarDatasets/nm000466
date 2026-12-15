@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of Chinese character strokes (five classes) and Hanyu Pinyin single vowels (six classes) for brain-computer interface research. Each participant completed two sessions of both tasks, yielding 84 continuous BDF recordings (about 78 hours) with trigger-derived event annotations. The dataset supports decoding of imagined handwriting in multi-class BCI studies.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz. In each trial a fixation cross with auditory cue and a task cue were followed by 4 s of imagined writing of a stroke or vowel, then rest. Each session comprised 200 stroke trials (4 runs) or 240 vowel trials (5 runs).",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of five Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI), intended for brain-computer interface research. Each participant completed two sessions of both tasks, yielding 84 continuous BDF recordings (about 78 hours) with trigger-derived event annotations. The dataset is a BIDS copy of the authors' Figshare release.",
+  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm, reference CPz, ground Fpz) at 1000 Hz. Each trial comprised a fixation with auditory cue, a task cue, 4 s of imagined handwriting, and a rest period. Sessions contained 200 trials (CCS-HI) or 240 trials (SV-HI) in multiple runs, with events reconstructed from the Status trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,10 +36,6 @@
     },
     {
       "term": "motor imagery"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -86,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e7410fa3e196783fa85c0792e1aa06a7e2a364776b60a5b4614809975fb7ccd8"
+  "source_hash": "ed012979f59d0599b017606ae26ef4190bab9d22b93460aee0af48f1ea7bcfe3"
 }
