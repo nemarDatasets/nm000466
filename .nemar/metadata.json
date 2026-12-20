@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of five Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI), intended for brain-computer interface research. Each participant completed two sessions of both tasks, giving 84 continuous BDF recordings (about 78 hours) with trial events derived from the trigger channel. The dataset is a BIDS copy of the authors' Figshare release.",
-  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz. In each trial, participants imagined writing a cued stroke (4 s imagery, 200 trials per session) or a cued vowel (4 s imagery, 240 trials per session) after a fixation and task cue, with rest periods between runs.",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of five Chinese character strokes and six Hanyu Pinyin single vowels, for brain-computer interface research. Each participant completed two sessions of both tasks (CCS-HI and SV-HI), yielding 84 recordings and over 18,000 labeled trials, with BDF files, BIDS events and channel metadata, and a quality-control derivative.",
+  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm, reference CPz, ground Fpz) at 1000 Hz. Each trial included a fixation cross with an auditory cue, a task cue showing the writing trajectory, 4 s of imagined writing, and rest. Sessions comprised multiple runs (4 runs of 50 trials for strokes, 5 runs of 48 trials for vowels). Events were derived from the Status trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,6 +36,12 @@
     },
     {
       "term": "motor imagery"
+    },
+    {
+      "term": "Hanyu Pinyin"
+    },
+    {
+      "term": "imagined handwriting"
     }
   ],
   "related_identifiers": [
@@ -82,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1b925a39fba58421393a61ae7dc8a41fb9c2d3d4bfbad91df7d526da9bb0b81d"
+  "source_hash": "675947742d8649301dc2c43734e74e8ed165fde6888a2b11f64d715c5d82e287"
 }
