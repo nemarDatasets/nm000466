@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery for brain-computer interface research. Participants imagined writing five basic Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI) across two sessions, yielding 84 recordings (about 78 hours) and 18,427 labelled trials. The data are provided in BIDS format with trigger-derived event tables, channel annotations and a quality-control summary.",
-  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm) at 1000 Hz, referenced to CPz. Each trial consisted of a fixation cross with an auditory cue, a task cue showing the writing trajectory, 4 s of imagined writing and a rest period. Each participant completed two sessions per task, with runs of 50 trials (strokes) or 48 trials (vowels).",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery for brain-computer interface research. Participants imagined writing five basic Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI) across two sessions, giving 84 recordings and about 78 hours of data. The BIDS release includes trial events derived from the trigger channel, channel quality annotations, electrode positions and participant information.",
+  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm), referenced to CPz, at 1000 Hz. Each trial had a fixation cross with an auditory cue, a task cue showing the writing trajectory, 4 s of imagery and a rest period. Each session had 200 CCS-HI trials (5 strokes) or 240 SV-HI trials (6 vowels) across multiple runs, with a mandatory rest between runs.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,10 +19,7 @@
       "term": "handwriting imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "Chinese character strokes"
@@ -78,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9b7170390f1a9ac061b65ed3861457c96874745f56ff19de28f3cc25287e0dc0"
+  "source_hash": "866e884bf2d00deb27fd92c6bbe9de208abe4c2e0186b616d4dd3c346e05daa1"
 }
