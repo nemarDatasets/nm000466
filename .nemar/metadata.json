@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery for brain-computer interface research. Participants imagined writing five basic Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI) across two sessions, giving 84 recordings and about 78 hours of data. The BIDS release includes trial events derived from the trigger channel, channel quality annotations, electrode positions and participant information.",
-  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm), referenced to CPz, at 1000 Hz. Each trial had a fixation cross with an auditory cue, a task cue showing the writing trajectory, 4 s of imagery and a rest period. Each session had 200 CCS-HI trials (5 strokes) or 240 SV-HI trials (6 vowels) across multiple runs, with a mandatory rest between runs.",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery for brain-computer interface research. Participants imagined writing five basic Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI) across two sessions. The dataset comprises 84 BDF recordings (about 78 hours) and 18,427 labelled trials, organized in BIDS format with quality-control derivatives.",
+  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm, reference CPz, ground Fpz) at 1000 Hz. Each trial included a fixation cross with an auditory cue, a task cue, 4 s of imagined handwriting and a rest period. Each session contained 200 CCS-HI trials (5 strokes) or 240 SV-HI trials (6 vowels), divided into runs with rest breaks. Events were reconstructed from the Status trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "866e884bf2d00deb27fd92c6bbe9de208abe4c2e0186b616d4dd3c346e05daa1"
+  "source_hash": "29d12bd6f752ef1222929c228828d58ec21fb8440ed4447b294e7a90819dedeb"
 }
