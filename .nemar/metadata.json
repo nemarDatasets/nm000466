@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG dataset for multi-class Chinese character stroke and pinyin vowel handwriting imagery (21 subjects, CCS-HI & SV-HI)",
-  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery for brain-computer interface research. Participants imagined writing five basic Chinese character strokes (CCS-HI) and six Hanyu Pinyin single vowels (SV-HI) across two sessions. The dataset comprises 84 BDF recordings (about 78 hours) and 18,427 labelled trials, organized in BIDS format with quality-control derivatives.",
-  "methods_description": "EEG was acquired with a Neuracle NeuSenW amplifier and a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm, reference CPz, ground Fpz) at 1000 Hz. Each trial included a fixation cross with an auditory cue, a task cue, 4 s of imagined handwriting and a rest period. Each session contained 200 CCS-HI trials (5 strokes) or 240 SV-HI trials (6 vowels), divided into runs with rest breaks. Events were reconstructed from the Status trigger channel.",
+  "description": "Raw 32-channel EEG recorded at 1000 Hz from 21 healthy adults performing handwriting imagery of Chinese character strokes (five classes) and Hanyu Pinyin single vowels (six classes), intended for brain-computer interface research. Each participant completed two sessions of both tasks, giving 84 continuous BDF recordings (about 78 hours) with trigger-derived event annotations. The release is a BIDS copy of the authors' Figshare deposit (creator of record: Fan Wang; the associated Data Descriptor is authored by Wang, Chen, Wang, Gong, Xu and Fu) and includes a quality-control derivative. The dataset is described in the Scientific Data Data Descriptor (doi:10.1038/s41597-026-06708-3), which should be cited alongside the dataset.",
+  "methods_description": "Recordings used a Neuracle NeuSenW amplifier with a 32-channel Ag/AgCl cap (10-10 positions, impedance below 10 kOhm, reference CPz, ground Fpz) at 1000 Hz. Each trial presented a fixation cross with auditory cue, a task cue showing the writing trajectory, 4 s of imagined writing, and a rest period. CCS-HI sessions had 4 runs of 50 trials and SV-HI sessions had 5 runs of 48 trials, with 120 s rests between runs. Events were rebuilt from the Status trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,6 +16,9 @@
       "term": "EEG"
     },
     {
+      "term": "electroencephalography"
+    },
+    {
       "term": "handwriting imagery"
     },
     {
@@ -26,6 +29,9 @@
     },
     {
       "term": "Pinyin vowels"
+    },
+    {
+      "term": "Hanyu Pinyin"
     },
     {
       "term": "motor imagery"
@@ -65,7 +71,7 @@
     "eeg"
   ],
   "sizes": [
-    "51.25 GB (192 files)"
+    "25.94 GB (85 files)"
   ],
   "formats": [
     ".bdf",
@@ -75,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "29d12bd6f752ef1222929c228828d58ec21fb8440ed4447b294e7a90819dedeb"
+  "source_hash": "fc63bf21288685d7018c8a5c98844dba94eefd5f0d791a763f824d2d70c89578"
 }
